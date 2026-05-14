@@ -1,0 +1,7 @@
+interface:
+  display_name: "论文格式检查"
+  short_description: "按学校要求核查并修订论文版式、字体与内容项"
+  default_prompt: "Use $thesis-format-checker to check my thesis draft against my school's formatting requirements and revise the document."
+
+policy:
+  allow_implicit_invocation: true
